@@ -14,3 +14,8 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+Drawn to cross-disciplinary thinking—where statistics, economics, philosophy, and practical engineering meet messy reality. Interested in real friction, human judgment, and building small things that actually work.
+
+- 🔭 **Current threads:** statistics, philosophy, pragmatic tooling
+- 🌱 **Setup:** Python, Git, Linux (Fedora / KDE)
+- 📫 **How to reach me:** `friday-humbly-bulk@duck.com`
